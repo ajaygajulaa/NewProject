@@ -46,7 +46,7 @@ button:focus-visible {
   margin: 0;
   padding: 1rem;
   box-sizing: border-box;
-  background: #000;
+  background: linear-gradient(135deg, #1c1c1c 0%, #3a1216 55%, #8f1d26 100%);
 }
 
 .login-card {
@@ -57,7 +57,7 @@ button:focus-visible {
   background: #fff;
   color: #000;
   text-align: left;
-  box-shadow: 0 0 0 1px #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
 .login-card h1 { margin: 0 0 0.5rem; font-size: 1.75rem; }
@@ -74,12 +74,13 @@ button:focus-visible {
   background: #fff;
   margin-bottom: 0.5rem;
 }
-.login-form input:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+.login-form input:focus-visible { outline: 3px solid #8f1d26; outline-offset: 2px; }
 .login-form button { margin-top: 0.5rem; }
 .login-error {
   margin: 0;
   padding: 0.5rem 0.75rem;
-  border: 1px solid #000;
+  border: 1px solid #8f1d26;
   border-left-width: 4px;
+  color: #8f1d26;
   font-size: 0.9rem;
 }

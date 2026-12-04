@@ -34,3 +34,6 @@ button:focus-visible {
   outline: 3px solid #172033;
   outline-offset: 3px;
 }
+
+.login-form { display: flex; flex-direction: column; gap: 0.5rem; max-width: 20rem; }
+.login-error { color: #b00020; margin: 0; }

@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open the URL printed by Vite. Edit `src/App.tsx` to change the page; Vite updates it during development.
+Open the URL printed by Vite. The app opens on a mock login page (`src/LoginPage.tsx`): any non-empty username and password signs you in; there is no server and the state is in memory only. Edit `src/App.tsx` to change the page; Vite updates it during development.
 
 ## Checks and production build
 

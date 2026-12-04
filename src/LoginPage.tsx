@@ -18,8 +18,10 @@ export default function LoginPage({ onSignIn }: Props) {
   }
 
   return (
-    <main>
+    <main className="login-page">
+      <div className="login-card">
       <h1>Log in</h1>
+      <p className="login-subtitle">Welcome back. Enter your details to continue.</p>
       <form className="login-form" onSubmit={handleSubmit} noValidate>
         <label htmlFor="username">Username</label>
         <input id="username" value={username} autoComplete="username" onChange={(e) => setUsername(e.target.value)} />
@@ -28,6 +30,7 @@ export default function LoginPage({ onSignIn }: Props) {
         {error && <p role="alert" className="login-error">{error}</p>}
         <button type="submit">Sign in</button>
       </form>
+      </div>
     </main>
   )
 }

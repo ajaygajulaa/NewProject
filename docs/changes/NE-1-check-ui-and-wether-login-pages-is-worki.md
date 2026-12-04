@@ -1,10 +1,11 @@
 # NE-1
 
 ## Summary
-Add mock login page gating the starter app
+Add mock login page with black and white styling
 
 ## What changed
 - New `src/LoginPage.tsx` (Username/Password form, validation error).
+- Rework (review feedback): login page restyled in black and white (black backdrop, white centred card, subtitle, bordered inputs, black buttons); `LoginPage.tsx` gained wrapper markup only.
 - `src/App.tsx`: in-memory signed-in state, Sign out button.
 - `src/index.css`: form styles. `src/App.test.tsx`: updated and extended. README note.
 
@@ -21,7 +22,7 @@ Add mock login page gating the starter app
 `npm test`, `npm run lint`, `npm run typecheck`, `npm run dev`.
 
 ## Tests
-Added 3 tests and updated the counter test to sign in first. `npm test`: 4 passed. Lint and typecheck: clean. No manual browser check was done.
+Added 3 tests and updated the counter test to sign in first. `npm test`: 4 passed. Lint and typecheck: clean. Rework: restyle only, tests unchanged and re-run (4 passed). No manual browser check was done.
 
 ## Docs updated
 README.md

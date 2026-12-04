@@ -1,3 +1,4 @@
+import "@factory-test/does-not-exist";
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 

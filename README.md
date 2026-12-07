@@ -24,3 +24,7 @@ npm run preview      # serve the production build locally
 ```
 
 Preview is for checking the build locally, not a production server.
+
+## Seed data
+
+`node scripts/generate-seed.js` regenerates `data/seed.sql` (a `products` table with 150,000 rows, ~9.8 MB). The file is committed.

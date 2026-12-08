@@ -23,7 +23,7 @@ Add product seed generator, seed.sql and seedRowCount
 `node scripts/generate-seed.js && git status`, then `npm test`, `npm run lint`, `npm run typecheck`.
 
 ## Tests
-Added 3 tests. Size rechecked after review request: seed.sql is 9,832,067 bytes (9.83 MB, within the 7-11 MB test bound); regenerating gives an identical md5. npm test: 4 passed. Lint and typecheck clean.
+Added 3 tests. Re-run on review request: regenerated seed.sql is 9,832,067 bytes (9.83 MB, within 7-11 MB bound), 150,000 rows, md5 unchanged (6dbb7256...). npm test: 4 passed. Lint and typecheck clean.
 
 ## Docs updated
 README.md

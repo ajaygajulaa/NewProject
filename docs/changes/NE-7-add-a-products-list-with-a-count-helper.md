@@ -20,7 +20,7 @@ Add products data generator and countProducts helper
 node scripts/generate-products.js; npm test; npm run lint; npm run typecheck
 
 ## Tests
-Added src/products.test.js. Re-checked after review request: generator rerun gives identical files; npm test 5 passed; lint and typecheck clean.
+Added src/products.test.js. Re-run again on request: generator output identical (no git diff); npm test 5 passed; lint and typecheck clean.
 
 ## Docs updated
 None needed.

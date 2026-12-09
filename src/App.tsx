@@ -1,16 +1,10 @@
 import { useState } from 'react'
+import HomePage from './HomePage'
+import LoginPage from './LoginPage'
 
 export default function App() {
-  const [count, setCount] = useState(0)
+  const [email, setEmail] = useState<string | null>(null)
 
-  return (
-    <main>
-      <h1>React + Vite</h1>
-      <p>A small starting point for your next app.</p>
-      <button type="button" onClick={() => setCount((value) => value + 1)}>
-        Count: {count}
-      </button>
-      <p>Edit <code>src/App.tsx</code> to get started.</p>
-    </main>
-  )
+  if (email === null) return <LoginPage onLogin={setEmail} />
+  return <HomePage email={email} onLogout={() => setEmail(null)} />
 }

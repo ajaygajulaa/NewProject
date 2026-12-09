@@ -1,7 +1,7 @@
 :root {
-  font-family: system-ui, sans-serif;
-  color: #172033;
-  background: #f4f6fa;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #000;
+  background: #fff;
 }
 
 body {
@@ -17,20 +17,70 @@ main {
 }
 
 button {
-  border: 0;
-  border-radius: 0.5rem;
+  border: 1px solid #000;
+  border-radius: 0.25rem;
   padding: 0.75rem 1.25rem;
-  color: white;
-  background: #3451b2;
+  color: #fff;
+  background: #000;
   font: inherit;
+  font-weight: 600;
   cursor: pointer;
 }
 
 button:hover {
-  background: #263d8c;
+  background: #fff;
+  color: #000;
 }
 
 button:focus-visible {
-  outline: 3px solid #172033;
+  outline: 3px solid #000;
   outline-offset: 3px;
+}
+
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #1c1c1c 0%, #3a1216 55%, #8f1d26 100%);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 22rem;
+  padding: 2.5rem 2rem;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: #000;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.login-card h1 { margin: 0 0 0.5rem; font-size: 1.75rem; }
+.login-subtitle { margin: 0 0 1.5rem; color: #555; font-size: 0.95rem; }
+
+.login-form { display: flex; flex-direction: column; gap: 0.5rem; }
+.login-form label { font-size: 0.85rem; font-weight: 600; }
+.login-form input {
+  padding: 0.7rem 0.75rem;
+  border: 1px solid #000;
+  border-radius: 0.25rem;
+  font: inherit;
+  color: #000;
+  background: #fff;
+  margin-bottom: 0.5rem;
+}
+.login-form input:focus-visible { outline: 3px solid #8f1d26; outline-offset: 2px; }
+.login-form button { margin-top: 0.5rem; }
+.login-error {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #8f1d26;
+  border-left-width: 4px;
+  color: #8f1d26;
+  font-size: 0.9rem;
 }

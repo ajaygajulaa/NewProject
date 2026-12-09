@@ -20,7 +20,7 @@ Criterion 1: `src/catalog.test.ts` "counts 150000 items in the prebuilt bundle" 
 `node scripts/build-catalog.js && npm test`
 
 ## Tests
-Added 4 tests in `src/catalog.test.ts`. `npm test`: 5 passed. `npm run lint`, `npm run typecheck`, `npm run build`: pass.
+Re-run on request: generator re-run (output identical), `npm test`: 5 passed (4 in `src/catalog.test.ts`). `npm run lint`, `npm run typecheck`, `npm run build`: pass.
 
 ## Docs updated
 None needed.

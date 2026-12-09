@@ -18,7 +18,7 @@ No routing or backend; any non-empty email and password is accepted. The starter
 `npm run dev`, log in with anything, then log out.
 
 ## Tests
-Four tests in `src/App.test.tsx`; npm test, lint and typecheck results below.
+Four tests in `src/App.test.tsx`. Re-run: `npm test` 4 passed; `npm run lint` clean; `npm run typecheck` clean.
 
 ## Docs updated
 README.md

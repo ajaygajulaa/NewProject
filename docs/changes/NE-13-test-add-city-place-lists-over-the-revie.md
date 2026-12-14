@@ -25,7 +25,7 @@ Add 10 city place lists and placeCount()
 ## Tests
 
 - `npm ci` fails in the repo (E404 on `@factory-test/does-not-exist`, from NE-2); `vite.config.ts` also imports it (NE-3).
-- In a temp copy with that dependency and import removed: tests 3 passed, typecheck, lint and build clean.
+- Re-checked after review: every city file matches the spec line by line (awk), no "generated"/"do not edit" text. In a temp copy with that dependency and import removed: 3 tests passed, tsc and eslint clean.
 
 ## Docs updated
 

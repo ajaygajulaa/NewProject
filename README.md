@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open the URL printed by Vite. Edit `src/App.tsx` to change the page; Vite updates it during development.
+Open the URL printed by Vite. The app shows a login form that accepts any non-empty email and password (no backend; state is in memory only), then a home page with a welcome message and a Log out button. See `src/App.tsx`, `src/LoginPage.tsx`, `src/HomePage.tsx`.
 
 ## Checks and production build
 
